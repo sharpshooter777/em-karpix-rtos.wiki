@@ -8,6 +8,8 @@ To update to Automate build and deploy procedure
 
 To update to Nvidia embedded boards and Nvidia powered desktops
 
+To update to new Intel vision embedded boards and AI on the edge systems
+
 To change video container from mp4 to mkv
 
 To enable dual screen monitors
