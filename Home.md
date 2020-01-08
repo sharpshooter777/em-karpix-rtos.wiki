@@ -19,3 +19,5 @@ This example shows Oracle Linux running Open Broadcaster Software and a Oracle V
 ![Single Screen example](https://github.com/sharpshooter777/em-karpix-rtos/blob/master/root/single_screen.jpg)
 
 This example shows Ubuntu 18 with single monitor setup.  I was working on openlogger that allowed logging of vehicle engine data to a sqlite database.  This is the simulator.
+
+The logging to database on the EM would be significant.  It would allow real time analysis to be shown right on the screen.  RFID enabled systems would be able to generate compliance codes right on the screen. ie Haul without scan...
