@@ -13,3 +13,5 @@ To change video container from mp4 to mkv
 To enable dual screen monitors
 
 ![Example of Dual Screen setup](https://github.com/sharpshooter777/em-karpix-rtos/blob/master/root/dual_screen.png)
+
+This example shows Oracle Linux running Open Broadcaster Software and a Oracle Virualbox OpenCPN image.  
