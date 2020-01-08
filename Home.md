@@ -11,3 +11,5 @@ To update to Nvidia embedded boards and Nvidia powered desktops
 To change video container from mp4 to mkv
 
 To enable dual screen monitors
+
+![Example of Dual Screen setup](https://github.com/sharpshooter777/em-karpix-rtos/blob/master/root/dual_screen.png)
