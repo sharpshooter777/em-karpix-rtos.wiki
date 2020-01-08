@@ -15,3 +15,5 @@ To enable dual screen monitors
 ![Example of Dual Screen setup](https://github.com/sharpshooter777/em-karpix-rtos/blob/master/root/dual_screen.png)
 
 This example shows Oracle Linux running Open Broadcaster Software and a Oracle Virualbox OpenCPN image.  A development image I made installing a lightweight window manager and OpenCPN is possible on the 3.12 Linux kernel.  Involved putting in dependencies one by one until it worked.  So I know it is possible but limits of the 3.12 kernel are to much.
+
+![Single Screen example](https://github.com/sharpshooter777/em-karpix-rtos/blob/master/root/single_screen.jpg)
